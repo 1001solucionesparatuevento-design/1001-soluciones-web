@@ -399,6 +399,51 @@
       line-height: 1.7;
     }
 
+    /* Minimalist Brand Authority Strip */
+    .brands-strip {
+      padding: 54px 20px;
+      border-top: 1px solid var(--gold-faint);
+      border-bottom: 1px solid var(--gold-faint);
+      background: linear-gradient(180deg, #050505 0%, #0B0906 50%, #050505 100%);
+    }
+    .brands-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .brands-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px 26px;
+      margin-top: 10px;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: clamp(16px, 2.2vw, 22px);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      transition: color 0.3s ease;
+    }
+    .brand-name:hover { color: var(--gold-light); }
+    .brand-sep {
+      color: var(--gold);
+      opacity: 0.6;
+      font-size: 11px;
+      user-select: none;
+    }
+    @media (max-width: 600px) {
+      .brand-sep { display: none; }
+      .brands-row { gap: 12px 20px; }
+    }
+
     /* Top 3 Star Services Cards */
     .top3-grid {
       display: grid;
@@ -931,6 +976,26 @@
             en un mismo día, desde 1 hasta 1,001 invitados.
           </p>
         </article>
+      </div>
+    </section>
+
+    <section class="brands-strip reveal" aria-label="Marcas y trayectoria">
+      <div class="brands-inner">
+        <p class="eyebrow">Respaldo Comprobado en San Luis Potosí</p>
+        <p class="section-desc" style="margin: 0 auto;">
+          Años de trayectoria brindando servicio desde celebraciones privadas hasta firmas y eventos de alto nivel:
+        </p>
+        <div class="brands-row">
+          <span class="brand-name">Grupo Modelo</span>
+          <span class="brand-sep" aria-hidden="true">✦</span>
+          <span class="brand-name">FENAPO</span>
+          <span class="brand-sep" aria-hidden="true">✦</span>
+          <span class="brand-name">Provi</span>
+          <span class="brand-sep" aria-hidden="true">✦</span>
+          <span class="brand-name">Tornillín</span>
+          <span class="brand-sep" aria-hidden="true">✦</span>
+          <span class="brand-name">Carnicería La Blanquita</span>
+        </div>
       </div>
     </section>
 
